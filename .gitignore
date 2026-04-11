@@ -1,0 +1,41 @@
+# 🔹 Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 🔹 Virtual environments
+venv/
+venv310/
+.env/
+
+# 🔹 Environment variables
+.env
+.env.*
+
+# 🔹 Testing & cache
+.pytest_cache/
+.cache/
+
+# 🔹 Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# 🔹 OS files
+.DS_Store
+Thumbs.db
+
+# 🔹 Logs
+*.log
+
+# 🔹 Build / distribution
+build/
+dist/
+*.egg-info/
+
+# 🔹 Output / project-specific
+output/
+scratch/
+sample_data/
+
+# 🔹 IDE files
+.vscode/
+.idea/

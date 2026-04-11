@@ -1,0 +1,15 @@
+pip install numpy opencv-python pillow matplotlib
+pip install pdf2image pymupdf
+pip install pytesseract
+pip install paddleocr easyocr
+pip install scikit-image
+pip install torch torchvision
+pip install realesrgan
+pip install layoutparser
+pip install detectron2   # optional, harder install
+pip install regex
+pip install nltk
+pip install spacy
+python -m spacy download en_core_web_sm
+pip install fastapi uvicorn
+pip install loguru
